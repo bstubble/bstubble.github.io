@@ -32,8 +32,11 @@
 - Replaced struts, motor mounts, swaybar links, and front lower control arms on my car
 
 ### Recent Books (2026)
-- Currently reading *On the Edge* by Richard Hammond
-- (On Hold) *The Exemplary Husband* by Stuart Scott
+- Currently reading
+    - *On the Edge* by Richard Hammond
+    - *The Last of the Breed* by Louis L'Amour (AB)
+
+- *Praying Like Monks, Living Like Fools* by Tyler Staton (AB)
 - *The Last Punisher* by Kevin Lacz (AB)
 - *A House in Space* by Henry S.F. Cooper, Jr.
 - *The Ghost Soldiers* by Hampton Sides (AB)
@@ -50,4 +53,4 @@
 - *Undaunted Courage* by Stephen E. Ambrose
 - *South: The ENDURANCE Expedition* by Ernest Shackleton
 
-  AB = Audiobook
+  *AB = Audiobook*
