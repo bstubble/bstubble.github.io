@@ -31,11 +31,13 @@
 - Resuming weight training and cardio to maintain gains during hike prep
 - Replaced struts, motor mounts, swaybar links, and front lower control arms on my car
 
-### Recent Books (2026)
-- Currently reading
-    - *On the Edge* by Richard Hammond
-    - *The Last of the Breed* by Louis L'Amour (AB)
+### 2026 Reading List
+In Progress
+- *On the Edge* by Richard Hammond
+- *The Last of the Breed* by Louis L'Amour (AB)
+<br><br>
 
+Completed
 - *Praying Like Monks, Living Like Fools* by Tyler Staton (AB)
 - *The Last Punisher* by Kevin Lacz (AB)
 - *A House in Space* by Henry S.F. Cooper, Jr.
