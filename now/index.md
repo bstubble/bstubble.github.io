@@ -25,19 +25,22 @@
   - CISSP
 
 ### Personal Projects / Activities
-- Daily driving EndeavourOS on my personal laptop
-- Considering CachyOS on another laptop
+- Daily driving CachyOS on my personal laptop
+- Installed CachyOS on another laptop (liked it so much I reloaded my personal laptop)
 - Using the Kinnu app to learn about new topics of interest
 - Resuming weight training and cardio to maintain gains during hike prep
 - Replaced struts, motor mounts, swaybar links, and front lower control arms on my car
+- Other issues to fix:
+	- Brakes pads and rotors
+	- Exhaust leak (common issue)
+	- Catalytic converter
 
 ### 2026 Reading List
-In Progress
+#### In Progress
 - *On the Edge* by Richard Hammond
 - *The Last of the Breed* by Louis L'Amour (AB)
-<br><br>
 
-Completed
+#### Completed
 - *Praying Like Monks, Living Like Fools* by Tyler Staton (AB)
 - *The Last Punisher* by Kevin Lacz (AB)
 - *A House in Space* by Henry S.F. Cooper, Jr.
@@ -55,4 +58,5 @@ Completed
 - *Undaunted Courage* by Stephen E. Ambrose
 - *South: The ENDURANCE Expedition* by Ernest Shackleton
 
-  *AB = Audiobook*
+
+<br>*AB = Audiobook*
